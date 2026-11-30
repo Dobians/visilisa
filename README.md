@@ -9,8 +9,8 @@
 ## Требования и запуск
 Для запуска проекта необходим установленный **Python 3**. Сторонние библиотеки не требуются (используются встроенные возможности Python).
 
-git clone https://github.com/Dobians/visilisa.git 
-cd visilisa 
+git clone https://github.com/Dobians/visilisa.git
+cd visilisa
 python game.py
 
 Структура проекта
