@@ -11,6 +11,8 @@
 1. Клонируйте репозиторий на локальный компьютер:
    ```bash
    git clone https://github.com/Dobians/visilisa.git
+   cd visilisa
+   python game.py
 
  * Запустите главный файл игры:
    python main.py
